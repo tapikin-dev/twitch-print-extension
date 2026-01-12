@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Paid Print Panel</title>
+  <link rel="stylesheet" href="./panel.css" />
+  <script src="https://extension-files.twitch.tv/helper/v1/twitch-ext.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <h2>Paid Print</h2>
+    <p id="status">Initializing…</p>
+
+    <input id="imageUrl" placeholder="https://i.imgur.com/example.png" />
+    <button id="buyBtn" disabled>Loading…</button>
+    <button id="clearBtn" disabled>Clear</button>
+
+    <pre id="log">—</pre>
+  </div>
+
+  <script src="./panel.js"></script>
+</body>
+</html>
